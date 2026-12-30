@@ -1,0 +1,3 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1798529763973,1448,Google_API,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,94053,118,1,1,null,0,72,621
+1798529764044,1448,Google_API,200,OK,Thread Group 1-1,text,true,,94053,118,1,1,https://www.google.com/,1211,0,621
